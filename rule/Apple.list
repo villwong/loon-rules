@@ -1,6 +1,6 @@
 # 自动合并自 v2fly + Blackmatrix7
-# 自动更新时间: 2026-11-15 22:26:22 UTC
-# 总规则数: 1927
+# 自动更新时间: 2026-12-01 14:01:56 UTC
+# 总规则数: 1931
 
 DOMAIN-KEYWORD,apple-support.akadns.net
 DOMAIN-KEYWORD,apple.com.akadns.net
@@ -1646,7 +1646,8 @@ DOMAIN,valid.apple.com
 DOMAIN,valid.origin-apple.com.akadns.net
 DOMAIN,amp-api.podcasts.apple.com
 DOMAIN,podcasts.apple.com
-DOMAIN,www-cdn.icloud.com.akadns.net
+DOMAIN-SUFFIX,icloud.com.akadns.net
+DOMAIN-SUFFIX,icloud.com.edgekey.net
 DOMAIN-SUFFIX,itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
@@ -1699,10 +1700,14 @@ DOMAIN,osxapps.itunes.g.aaplimg.com
 DOMAIN-SUFFIX,apple
 DOMAIN-SUFFIX,apple-studies.com
 DOMAIN-SUFFIX,axm-usercontent-apple.com
-DOMAIN,apple.com.akadns.net
-DOMAIN,configuration-lb.ls-apple.com.akadns.net
-DOMAIN,push-apple.com.akadns.net
+DOMAIN-SUFFIX,apple-support.akadns.net
+DOMAIN-SUFFIX,apple.com.akadns.net
+DOMAIN-SUFFIX,apple.com.edgekey.net
+DOMAIN-SUFFIX,cdn-apple.com.akadns.net
 DOMAIN-SUFFIX,courier-push-apple.com.akadns.net
+DOMAIN-SUFFIX,ls-apple.com.akadns.net
+DOMAIN-SUFFIX,origin-apple.com.akadns.net
+DOMAIN-SUFFIX,push-apple.com.akadns.net
 DOMAIN-SUFFIX,captive.apple.com
 DOMAIN,amp-api-edge.apps.apple.com
 DOMAIN,amp-api-search-edge.apps.apple.com
@@ -1874,7 +1879,6 @@ DOMAIN-SUFFIX,api-adservices.apple.com
 DOMAIN-SUFFIX,iadsdk.apple.com
 DOMAIN-SUFFIX,iad.apple.com
 DOMAIN-SUFFIX,push.apple.com
-DOMAIN-SUFFIX,push-apple.com.akadns.net
 DOMAIN-SUFFIX,apns.apple.com
 IP-CIDR,17.249.0.0/16,no-resolve
 IP-CIDR,17.252.0.0/16,no-resolve

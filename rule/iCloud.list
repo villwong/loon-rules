@@ -1,6 +1,6 @@
 # 自动合并 iCloud 与 iCloud Drive/Photos 规则
-# 自动更新时间: 2026-09-21 14:26:20 UTC
-# 总规则数: 62
+# 自动更新时间: 2026-12-01 14:01:56 UTC
+# 总规则数: 63
 
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,apple-icloud.cn
@@ -63,4 +63,5 @@ DOMAIN-SUFFIX,mylcloud.net
 DOMAIN-SUFFIX,www-cdn.icloud.com.akadns.net
 DOMAIN-SUFFIX,wwwicloud.com
 DOMAIN-KEYWORD,icloud.com.akadns.net
-DOMAIN,www-cdn.icloud.com.akadns.net
+DOMAIN-SUFFIX,icloud.com.akadns.net
+DOMAIN-SUFFIX,icloud.com.edgekey.net
