@@ -1,6 +1,6 @@
 # 自动合并 v2fly IP 地理检测分类 + 本地严格审核补充
-# 自动更新时间: 2026-11-28 14:58:33 UTC
-# 总规则数: 1706
+# 自动更新时间: 2026-12-14 12:14:36 UTC
+# 总规则数: 1707
 
 DOMAIN-SUFFIX,02ip.ru
 DOMAIN-SUFFIX,101ip.ru
@@ -1440,6 +1440,7 @@ DOMAIN-SUFFIX,sixte.st
 DOMAIN-SUFFIX,spamhaus.org
 DOMAIN-SUFFIX,spur.us
 DOMAIN-SUFFIX,spyber.com
+DOMAIN,stat.ripe.net
 DOMAIN-SUFFIX,sxgeo.city
 DOMAIN-SUFFIX,sypexgeo.net
 DOMAIN-SUFFIX,telize.com

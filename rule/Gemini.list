@@ -1,6 +1,6 @@
 # 自动合并自 v2fly + Blackmatrix7
-# 自动更新时间: 2026-12-12 09:08:18 UTC
-# 总规则数: 63
+# 自动更新时间: 2026-12-14 12:14:36 UTC
+# 总规则数: 64
 
 DOMAIN,ai.google.dev
 DOMAIN,alkalimakersuite-pa.clients6.google.com
@@ -65,3 +65,4 @@ DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,gemma.ai
+DOMAIN-SUFFIX,g.ai

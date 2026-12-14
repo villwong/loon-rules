@@ -1,6 +1,6 @@
 # Google 全生态规则，自动合并总表与子表
-# 自动更新时间: 2026-12-12 09:08:18 UTC
-# 总规则数: 1142
+# 自动更新时间: 2026-12-14 12:14:36 UTC
+# 总规则数: 1143
 
 DOMAIN,voice.telephony.goog
 DOMAIN-SUFFIX,0emm.com
@@ -712,6 +712,7 @@ DOMAIN,update.crashlytics.com
 DOMAIN-SUFFIX,pub.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,gemma.ai
+DOMAIN-SUFFIX,g.ai
 DOMAIN,redirector.c.play.google.com
 DOMAIN-SUFFIX,get.new
 DOMAIN-SUFFIX,get.rsvp
