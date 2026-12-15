@@ -1,6 +1,6 @@
 # Google 全生态规则，自动合并总表与子表
-# 自动更新时间: 2026-12-14 12:14:36 UTC
-# 总规则数: 1143
+# 自动更新时间: 2026-12-15 13:40:41 UTC
+# 总规则数: 1145
 
 DOMAIN,voice.telephony.goog
 DOMAIN-SUFFIX,0emm.com
@@ -740,6 +740,7 @@ DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube.ae
 DOMAIN-SUFFIX,youtube.al
@@ -940,6 +941,7 @@ DOMAIN-SUFFIX,analytics-alv.google.com
 DOMAIN-SUFFIX,app-ads-services.com
 DOMAIN-SUFFIX,app-analytics-services-att.com
 DOMAIN-SUFFIX,doubleclick.cn
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,fcmatch.google.com
 DOMAIN-SUFFIX,googleadapis.l.google.com
 DOMAIN-SUFFIX,googleads-cn.com
