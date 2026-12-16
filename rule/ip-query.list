@@ -1,6 +1,6 @@
 # 自动合并 v2fly IP 地理检测分类 + 本地严格审核补充
-# 自动更新时间: 2026-12-14 12:14:36 UTC
-# 总规则数: 1707
+# 自动更新时间: 2026-12-16 20:44:40 UTC
+# 总规则数: 1708
 
 DOMAIN-SUFFIX,02ip.ru
 DOMAIN-SUFFIX,101ip.ru
@@ -53,6 +53,7 @@ DOMAIN-SUFFIX,adresseip.org
 DOMAIN,am.i.mullvad.net
 DOMAIN-SUFFIX,api-bdc.io
 DOMAIN-SUFFIX,api-bdc.net
+DOMAIN,api.beacondb.net
 DOMAIN-SUFFIX,apiip.ir
 DOMAIN-SUFFIX,apiip.net
 DOMAIN-SUFFIX,apip.cc

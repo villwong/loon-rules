@@ -1,6 +1,6 @@
 # OpenAI、Anthropic、Gemini 与 Muse/Meta AI 聚合规则
-# 自动更新时间: 2026-12-14 12:14:36 UTC
-# 总规则数: 154
+# 自动更新时间: 2026-12-16 20:44:40 UTC
+# 总规则数: 155
 
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,chat.openai.com.cdn.cloudflare.net
@@ -42,6 +42,7 @@ DOMAIN-SUFFIX,chatgpt.site
 DOMAIN-SUFFIX,crixet.com
 DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sora.com
