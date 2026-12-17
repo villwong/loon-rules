@@ -1,6 +1,6 @@
 # 自动合并自 v2fly + Blackmatrix7
-# 自动更新时间: 2026-12-01 14:01:56 UTC
-# 总规则数: 1931
+# 自动更新时间: 2026-12-17 21:45:09 UTC
+# 总规则数: 1933
 
 DOMAIN-KEYWORD,apple-support.akadns.net
 DOMAIN-KEYWORD,apple.com.akadns.net
@@ -1629,6 +1629,7 @@ DOMAIN,cdn-cn1.apple-mapkit.com
 DOMAIN,cdn-cn2.apple-mapkit.com
 DOMAIN,cdn-cn3.apple-mapkit.com
 DOMAIN,cdn-cn4.apple-mapkit.com
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api-edge.music.apple.com
 DOMAIN,amp-api.music.apple.com
 DOMAIN,js-cdn.music.apple.com
@@ -1679,6 +1680,7 @@ DOMAIN,play-edge.itunes.apple.com
 DOMAIN,play.itunes.apple.com
 DOMAIN,podcasts.itunes.apple.com
 DOMAIN,radio.itunes.apple.com
+DOMAIN,sandbox.itunes.apple.com
 DOMAIN,se-edge.itunes.apple.com
 DOMAIN,se2.itunes.apple.com
 DOMAIN,search.itunes.apple.com

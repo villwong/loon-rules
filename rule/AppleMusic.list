@@ -1,6 +1,6 @@
 # 自动合并 Apple Music 规则
-# 自动更新时间: 2026-09-21 14:26:20 UTC
-# 总规则数: 26
+# 自动更新时间: 2026-12-17 21:45:09 UTC
+# 总规则数: 27
 
 DOMAIN,aod-ssl.itunes.apple.com
 DOMAIN,aod.itunes.apple.com
@@ -21,6 +21,7 @@ DOMAIN-SUFFIX,applemusicconnect.com
 DOMAIN-SUFFIX,applemusicfestival.com
 DOMAIN-SUFFIX,musickit.net
 DOMAIN-SUFFIX,wwwapplemusic.com
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api-edge.music.apple.com
 DOMAIN,amp-api.music.apple.com
 DOMAIN,js-cdn.music.apple.com
