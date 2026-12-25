@@ -902,7 +902,10 @@ class RuleUpdaterTests(unittest.TestCase):
         self.assertEqual(youtube.output, Path("rule/YouTube.list"))
         self.assertEqual(
             [source.format_name for source in youtube.sources],
-            ["loon-list", "loon-list", "v2fly-domain-list"],
+            ["loon-list", "loon-list", "v2fly-domain-list", "loon-list", "loon-list"],
+        )
+        self.assertTrue(
+            any("SynlenceRule" in source.url for source in youtube.sources)
         )
         self.assertTrue(
             youtube.sources[1].url.endswith("/YouTubeMusic/YouTubeMusic.list")
@@ -917,8 +920,9 @@ class RuleUpdaterTests(unittest.TestCase):
         self.assertEqual(google.output, Path("rule/Google.list"))
         self.assertEqual(
             [source.format_name for source in google.sources],
-            ["loon-list", "v2fly-domain-list"],
+            ["loon-list", "v2fly-domain-list", "loon-list"],
         )
+        self.assertIn("SynlenceRule", google.sources[2].url)
         self.assertEqual(
             set(google.sources[0].include_types),
             updater.SUPPORTED_LOON_TYPES,
@@ -956,9 +960,12 @@ class RuleUpdaterTests(unittest.TestCase):
             name: [source.url for source in services_by_name[name].sources]
             for name in ("Gemini", "Anthropic", "OpenAI")
         }
-        self.assertTrue(source_urls["Gemini"][-1].endswith("/data/google-deepmind"))
-        self.assertTrue(source_urls["Anthropic"][-1].endswith("/data/anthropic"))
-        self.assertTrue(source_urls["OpenAI"][-1].endswith("/data/openai"))
+        self.assertTrue(any(url.endswith("/data/google-deepmind") for url in source_urls["Gemini"]))
+        self.assertTrue(any(url.endswith("/data/anthropic") for url in source_urls["Anthropic"]))
+        self.assertTrue(any(url.endswith("/data/openai") for url in source_urls["OpenAI"]))
+        for urls in source_urls.values():
+            self.assertTrue(any("SynlenceRule" in url for url in urls))
+            self.assertTrue(any("VPSDance/ai-proxy-rules" in url for url in urls))
         self.assertTrue(any("/Loon/Gemini/" in url for url in source_urls["Gemini"]))
         self.assertTrue(any("/Loon/BardAI/" in url for url in source_urls["Gemini"]))
         self.assertTrue(
@@ -979,8 +986,14 @@ class RuleUpdaterTests(unittest.TestCase):
         self.assertNotIn("ChatGPT", services_by_name)
         self.assertEqual(
             services_by_name["AI"].include_services,
-            ("OpenAI", "Anthropic", "Gemini", "MuseAI"),
+            (
+                "OpenAI", "Anthropic", "Gemini", "MuseAI", "Perplexity", "Grok",
+                "HuggingFace", "Midjourney", "Suno", "ElevenLabs", "Cursor",
+                "Replicate", "Runway", "OpenRouter", "Groq",
+            ),
         )
+        # Domestic AI stays out of the overseas AI aggregate.
+        self.assertNotIn("DeepSeek", services_by_name["AI"].include_services)
 
     def test_muse_merges_scoped_upstreams_into_ai_without_domain_leaks(self) -> None:
         config = json.loads(updater.DEFAULT_CONFIG_PATH.read_text(encoding="utf-8"))
@@ -991,13 +1004,20 @@ class RuleUpdaterTests(unittest.TestCase):
             if source["format"] != "local-loon-list"
         ]}
         expected_roots = {"muse.ai", "meta.ai", "metaaivm.com"}
+        scoped_roots = expected_roots | {
+            "metaaiusercontent.com", "museai.com", "ai.meta.com", "aidemos.meta.com",
+        }
         self.assertEqual(
             {source["format"] for source in muse["sources"]},
-            {"v2fly-domain-list", "loon-domain-set"},
+            {"v2fly-domain-list", "loon-domain-set", "loon-list"},
         )
-        for source in muse["sources"]:
+        for source in muse["sources"][:2]:
             self.assertEqual(set(source["include_domains"]), expected_roots)
-        v2fly_url, blackmatrix_url = (source["url"] for source in muse["sources"])
+        for source in muse["sources"][2:]:
+            self.assertEqual(set(source["include_domains"]), scoped_roots)
+        (
+            v2fly_url, blackmatrix_url, synlence_url, vpsdance_url,
+        ) = (source["url"] for source in muse["sources"])
         self.assertTrue(v2fly_url.endswith("/data/meta"))
         self.assertTrue(blackmatrix_url.endswith("/Global/Global_Domain.list"))
         responses = {
@@ -1012,6 +1032,17 @@ class RuleUpdaterTests(unittest.TestCase):
                 ".meta.ai\n.metaaivm.com\n.muse.ai\napi.meta.ai\nmeta.ai\n"
                 ".evilmeta.ai\n.meta.ai.evil.test\n.skiv.com\n.facebook.com\n"
             ),
+            synlence_url: (
+                "DOMAIN-SUFFIX,meta.ai\nDOMAIN-SUFFIX,metaaiusercontent.com\n"
+                "DOMAIN-SUFFIX,metaaivm.com\nDOMAIN-SUFFIX,muse.ai\n"
+                "DOMAIN-SUFFIX,facebook.com\nDOMAIN-SUFFIX,atmeta.com\n"
+            ),
+            vpsdance_url: (
+                "DOMAIN-SUFFIX,ai.meta.com\nDOMAIN-SUFFIX,aidemos.meta.com\n"
+                "DOMAIN-SUFFIX,meta.ai\nDOMAIN-SUFFIX,metaaiusercontent.com\n"
+                "DOMAIN-SUFFIX,metaaivm.com\nDOMAIN-SUFFIX,muse.ai\n"
+                "DOMAIN-SUFFIX,llama.com\nDOMAIN-SUFFIX,atmeta.com\n"
+            ),
         }
         expected_rules = {
             "DOMAIN-SUFFIX,meta.ai",
@@ -1020,6 +1051,9 @@ class RuleUpdaterTests(unittest.TestCase):
             "DOMAIN,api.muse.ai",
             "DOMAIN,api.meta.ai",
             "DOMAIN,meta.ai",
+            "DOMAIN-SUFFIX,metaaiusercontent.com",
+            "DOMAIN-SUFFIX,ai.meta.com",
+            "DOMAIN-SUFFIX,aidemos.meta.com",
         }
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -1180,10 +1214,16 @@ class RuleUpdaterTests(unittest.TestCase):
                 service = services_by_name[name]
                 self.assertEqual(service.output, Path(f"rule/{name}.list"))
                 self.assertTrue(
-                    service.sources[-1].url.endswith(f"/data/{v2fly_category}")
+                    any(
+                        source.url.endswith(f"/data/{v2fly_category}")
+                        for source in service.sources
+                    )
+                )
+                self.assertTrue(
+                    any("SynlenceRule" in source.url for source in service.sources)
                 )
                 if blackmatrix_name is None:
-                    self.assertEqual(len(service.sources), 1)
+                    self.assertEqual(len(service.sources), 2)
                 else:
                     self.assertGreaterEqual(len(service.sources), 2)
                     self.assertIn(
@@ -1229,13 +1269,14 @@ class RuleUpdaterTests(unittest.TestCase):
                 "loon-domain-set",
                 "loon-list",
                 "v2fly-domain-list",
+                "loon-list",
             ],
             "ApplePush": ["local-loon-list"],
-            "TikTok": ["loon-list", "v2fly-domain-list"],
-            "ChinaMax": ["loon-list", "loon-domain-set", "loon-list"],
-            "GoogleVoice": ["loon-list", "local-loon-list"],
-            "Twitter": ["loon-list", "loon-list", "v2fly-domain-list"],
-            "WhatsApp": ["loon-list", "loon-list", "v2fly-domain-list"],
+            "TikTok": ["loon-list", "v2fly-domain-list", "loon-list"],
+            "ChinaMax": ["loon-list", "loon-domain-set", "loon-list", "loon-list"],
+            "GoogleVoice": ["loon-list", "local-loon-list", "loon-list"],
+            "Twitter": ["loon-list", "loon-list", "v2fly-domain-list", "loon-list"],
+            "WhatsApp": ["loon-list", "loon-list", "v2fly-domain-list", "loon-list"],
         }
 
         for name, formats in expected_formats.items():
@@ -1283,6 +1324,10 @@ class RuleUpdaterTests(unittest.TestCase):
         self.assertTrue(
             any(url.endswith("/ChinaMax_Resolve.list") for url in china_urls)
         )
+
+        for source in services_by_name["ChinaMax"].sources:
+            if source.format_name == "loon-list":
+                self.assertNotIn("DOMAIN-KEYWORD", source.include_types)
 
         twitter_urls = [
             source.url for source in services_by_name["Twitter"].sources
@@ -1457,6 +1502,19 @@ class RuleUpdaterTests(unittest.TestCase):
                 "DOMAIN-SUFFIX,muse.ai",
                 "DOMAIN-SUFFIX,meta.ai",
                 "DOMAIN-SUFFIX,metaaivm.com",
+                "DOMAIN-SUFFIX,ai.meta.com",
+                "DOMAIN,imagine.meta.com",
+                "DOMAIN,genai-hatch-realtime.facebook.com",
+                "DOMAIN,meta-ai-realtime.facebook.com",
+                "DOMAIN,accountscenter.meta.com",
+            },
+            "AI": {
+                "DOMAIN-SUFFIX,perplexity.ai",
+                "DOMAIN-SUFFIX,grok.com",
+                "DOMAIN-SUFFIX,huggingface.co",
+                "DOMAIN-SUFFIX,midjourney.com",
+                "DOMAIN-SUFFIX,suno.com",
+                "DOMAIN-SUFFIX,elevenlabs.io",
             },
             "WhatsApp": {"DOMAIN-SUFFIX,whatsapp.com"},
             "Bybit": {"DOMAIN-SUFFIX,bybit.com"},
@@ -1637,7 +1695,7 @@ class RuleUpdaterTests(unittest.TestCase):
             for path in (updater.REPOSITORY_ROOT / "rule").glob("*.list")
         }
 
-        self.assertEqual(len(services), 37)
+        self.assertEqual(len(services), 87)
         self.assertEqual(configured, generated)
         self.assertTrue(
             all((updater.REPOSITORY_ROOT / output).is_file() for output in configured)

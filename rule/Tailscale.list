@@ -1,0 +1,7 @@
+# Tailscale 规则
+# 自动更新时间: 2026-12-25 10:46:29 UTC
+# 总规则数: 3
+
+DOMAIN-SUFFIX,tailscale.com
+DOMAIN-SUFFIX,tailscale.io
+DOMAIN-SUFFIX,ts.net

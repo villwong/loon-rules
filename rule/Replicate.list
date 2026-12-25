@@ -1,0 +1,7 @@
+# Replicate AI 平台规则
+# 自动更新时间: 2026-12-25 10:46:29 UTC
+# 总规则数: 3
+
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,replicate.delivery
+DOMAIN-SUFFIX,replicateassets.com

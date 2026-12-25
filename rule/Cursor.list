@@ -1,0 +1,9 @@
+# Cursor AI 编程规则
+# 自动更新时间: 2026-12-25 10:46:29 UTC
+# 总规则数: 5
+
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,cursorvm.com

@@ -1,0 +1,8 @@
+# Zoom 会议规则
+# 自动更新时间: 2026-12-25 10:46:29 UTC
+# 总规则数: 4
+
+DOMAIN-SUFFIX,zoom.com
+DOMAIN-SUFFIX,zoom.com.cn
+DOMAIN-SUFFIX,zoom.us
+DOMAIN-SUFFIX,zoomgov.com

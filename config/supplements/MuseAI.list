@@ -31,3 +31,10 @@ DOMAIN,lookaside.facebook.com
 DOMAIN,meta.graph.meta.com
 DOMAIN,accountscenter.meta.com
 DOMAIN,shortwave.facebook.com
+
+# Muse / Meta AI realtime and imagine endpoints named in SynlenceRule AI
+# (fmz200/handmade upstream), audited 2026-12-25. Exact hosts only.
+DOMAIN,genai-hatch-realtime.facebook.com
+DOMAIN,meta-ai-realtime.facebook.com
+DOMAIN,imagine.meta.com
+DOMAIN,ar-genai.graph.meta.com

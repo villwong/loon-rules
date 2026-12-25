@@ -1,14 +1,20 @@
-# Muse 与 Meta AI 专用规则，自动合并自 v2fly + Blackmatrix7
-# 自动更新时间: 2026-10-17 19:02:29 UTC
-# 总规则数: 16
+# Muse 与 Meta AI 专用规则，自动合并 v2fly + Blackmatrix7 + SynlenceRule/VPSDance 收窄源与本地补充
+# 自动更新时间: 2026-12-25 10:46:29 UTC
+# 总规则数: 22
 
 DOMAIN,accountscenter.meta.com
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
+DOMAIN,ar-genai.graph.meta.com
 DOMAIN,auth.meta.com
 DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN,genai-hatch-realtime.facebook.com
 DOMAIN-SUFFIX,hatch.club
 DOMAIN-SUFFIX,hatch.ecto1.ai
+DOMAIN,imagine.meta.com
 DOMAIN,lookaside.facebook.com
 DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+DOMAIN,meta-ai-realtime.facebook.com
 DOMAIN-SUFFIX,meta.ai
 DOMAIN,meta.graph.meta.com
 DOMAIN-SUFFIX,metaaiusercontent.com

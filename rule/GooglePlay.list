@@ -1,5 +1,5 @@
-# Google Play 与 Android 应用服务规则
-# 自动更新时间: 2026-09-21 14:26:20 UTC
+# Google Play 与 Android 应用服务规则，自动合并 v2fly + SynlenceRule
+# 自动更新时间: 2026-12-25 10:46:28 UTC
 # 总规则数: 8
 
 DOMAIN-SUFFIX,googleplay.com

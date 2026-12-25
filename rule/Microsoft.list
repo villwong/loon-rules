@@ -1,6 +1,6 @@
 # Microsoft 全生态规则，包含 GitHub 子表
-# 自动更新时间: 2026-11-27 16:03:05 UTC
-# 总规则数: 878
+# 自动更新时间: 2026-12-25 10:46:29 UTC
+# 总规则数: 879
 
 DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN-SUFFIX,1drv.ms
@@ -852,6 +852,7 @@ DOMAIN,vlportal.download.prss.microsoft.com
 DOMAIN,volic.download.prss.microsoft.com
 DOMAIN,vz.download.prss.microsoft.com
 DOMAIN,windbg.download.prss.microsoft.com
+DOMAIN-SUFFIX,powerapps.com
 DOMAIN-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net
 DOMAIN-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com
 DOMAIN-SUFFIX,github-cloud.s3.amazonaws.com

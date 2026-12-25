@@ -1,6 +1,6 @@
-# 自动合并自 v2fly + Blackmatrix7
-# 自动更新时间: 2026-12-17 21:45:09 UTC
-# 总规则数: 1933
+# 自动合并自 v2fly + Blackmatrix7 + SynlenceRule
+# 自动更新时间: 2026-12-25 10:46:28 UTC
+# 总规则数: 1946
 
 DOMAIN-KEYWORD,apple-support.akadns.net
 DOMAIN-KEYWORD,apple.com.akadns.net
@@ -1880,6 +1880,14 @@ DOMAIN-SUFFIX,advertising.apple.com
 DOMAIN-SUFFIX,api-adservices.apple.com
 DOMAIN-SUFFIX,iadsdk.apple.com
 DOMAIN-SUFFIX,iad.apple.com
+DOMAIN-SUFFIX,apple-events.akamaized.net
+DOMAIN-SUFFIX,appleworldwidedeveloper.hb-api.omtrdc.net
+DOMAIN-SUFFIX,appleworldwidedeveloper.sc.omtrdc.net
+DOMAIN-SUFFIX,beatselectronicsllc.tt.omtrdc.net
+DOMAIN-SUFFIX,digicert.cn
+DOMAIN-SUFFIX,e16991.b.akamaiedge.net
+DOMAIN-SUFFIX,p-events-delivery.akamaized.net
+IP-CIDR6,2a01:b747::/32,no-resolve
 DOMAIN-SUFFIX,push.apple.com
 DOMAIN-SUFFIX,apns.apple.com
 IP-CIDR,17.249.0.0/16,no-resolve
@@ -1935,3 +1943,8 @@ DOMAIN,mask-t.apple-dns.net
 DOMAIN,mask.apple-dns.net
 DOMAIN-SUFFIX,mask-h2.icloud.com
 DOMAIN-SUFFIX,mask.icloud.com
+DOMAIN,apple-relay.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,apple-relay.mask.apple-dns.net
+DOMAIN,cp4.cloudflare.com

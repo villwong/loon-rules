@@ -1,0 +1,10 @@
+# Apple Intelligence 与 Private Relay 相关规则
+# 自动更新时间: 2026-12-25 10:46:29 UTC
+# 总规则数: 6
+
+DOMAIN,apple-relay.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,apple-relay.mask.apple-dns.net
+DOMAIN,cp4.cloudflare.com
+DOMAIN,gspe1-ssl.ls.apple.com

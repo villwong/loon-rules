@@ -1,0 +1,3 @@
+# Non-ASCII IDN entries from upstream; Loon rule files here stay ASCII-only.
+DOMAIN-SUFFIX,神奇宝贝.cn
+DOMAIN-SUFFIX,神奇宝贝.net

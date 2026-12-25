@@ -1,6 +1,6 @@
-# 自动合并自 v2fly + Blackmatrix7
-# 自动更新时间: 2026-12-16 20:44:40 UTC
-# 总规则数: 53
+# 自动合并自 v2fly + Blackmatrix7 + SynlenceRule
+# 自动更新时间: 2026-12-25 10:46:28 UTC
+# 总规则数: 69
 
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,chat.openai.com.cdn.cloudflare.net
@@ -55,3 +55,19 @@ DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,openai.qualtrics.com
+DOMAIN-SUFFIX,challenges.cloudflare.com
+IP-CIDR,199.47.142.0/23,no-resolve
+IP-CIDR6,2604:f20::/32,no-resolve
+IP-ASN,401518,no-resolve
+DOMAIN,cdn.workos.com
+DOMAIN,challenges.cloudflare.com
+DOMAIN,client-api.arkoselabs.com
+DOMAIN,forwarder.workos.com
+DOMAIN,frontend-apps-multi-region.workos.com
+DOMAIN,images.workoscdn.com
+DOMAIN,setup.workos.com
+DOMAIN,workos.imgix.net
+DOMAIN,api.statsig.com
+DOMAIN,js.stripe.com
+DOMAIN,rum.browser-intake-datadoghq.com
+DOMAIN-SUFFIX,statsigapi.net

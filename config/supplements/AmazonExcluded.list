@@ -1,0 +1,5 @@
+# Shared CDN / cloud parent domains must stay out of the Amazon child table.
+# Subscribing Amazon should not pull every CloudFront or S3-hosted site.
+DOMAIN-SUFFIX,cloudfront.net
+DOMAIN-SUFFIX,amazonaws.com
+DOMAIN-SUFFIX,llnwd.net

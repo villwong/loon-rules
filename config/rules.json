@@ -3,7 +3,7 @@
     {
       "name": "Apple",
       "output": "rule/Apple.list",
-      "header": "自动合并自 v2fly + Blackmatrix7",
+      "header": "自动合并自 v2fly + Blackmatrix7 + SynlenceRule",
       "include_services": [
         "ApplePush",
         "AppStore",
@@ -13,7 +13,8 @@
         "AppleNews",
         "Siri",
         "TestFlight",
-        "AppleProxy"
+        "AppleProxy",
+        "AppleIntelligence"
       ],
       "sources": [
         {
@@ -39,6 +40,12 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/apple",
           "format": "v2fly-domain-list",
           "min_rules": 800
+        },
+        {
+          "name": "SynlenceRule Apple",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Apple/Apple.list",
+          "format": "loon-list",
+          "min_rules": 801
         }
       ]
     },
@@ -71,6 +78,12 @@
           "path": "config/supplements/AppStore.list",
           "format": "local-loon-list",
           "min_rules": 10
+        },
+        {
+          "name": "SynlenceRule AppStore",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/AppStore/AppStore.list",
+          "format": "loon-list",
+          "min_rules": 1
         }
       ]
     },
@@ -90,6 +103,12 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/icloud",
           "format": "v2fly-domain-list",
           "min_rules": 45
+        },
+        {
+          "name": "SynlenceRule iCloud",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/iCloud/iCloud.list",
+          "format": "loon-list",
+          "min_rules": 30
         }
       ]
     },
@@ -109,6 +128,12 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/apple-music",
           "format": "v2fly-domain-list",
           "min_rules": 12
+        },
+        {
+          "name": "SynlenceRule AppleMusic",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/AppleMusic/AppleMusic.list",
+          "format": "loon-list",
+          "min_rules": 10
         }
       ]
     },
@@ -128,6 +153,12 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/apple-tvplus",
           "format": "v2fly-domain-list",
           "min_rules": 6
+        },
+        {
+          "name": "SynlenceRule AppleTV",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/AppleTV/AppleTV.list",
+          "format": "loon-list",
+          "min_rules": 5
         }
       ]
     },
@@ -146,6 +177,12 @@
           "name": "Audited Apple News supplement",
           "path": "config/supplements/AppleNews.list",
           "format": "local-loon-list",
+          "min_rules": 1
+        },
+        {
+          "name": "SynlenceRule AppleNews",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/AppleNews/AppleNews.list",
+          "format": "loon-list",
           "min_rules": 1
         }
       ]
@@ -179,6 +216,12 @@
           "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/TestFlight/TestFlight.list",
           "format": "loon-list",
           "min_rules": 3
+        },
+        {
+          "name": "SynlenceRule TestFlight",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/TestFlight/TestFlight.list",
+          "format": "loon-list",
+          "min_rules": 1
         }
       ]
     },
@@ -210,6 +253,12 @@
           "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/iCloudPrivateRelay/iCloudPrivateRelay.list",
           "format": "loon-list",
           "min_rules": 5
+        },
+        {
+          "name": "SynlenceRule AppleProxy",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/AppleProxy/AppleProxy.list",
+          "format": "loon-list",
+          "min_rules": 22
         }
       ]
     },
@@ -242,7 +291,7 @@
     {
       "name": "TikTok",
       "output": "rule/TikTok.list",
-      "header": "自动合并自 v2fly + Blackmatrix7",
+      "header": "自动合并自 v2fly + Blackmatrix7 + SynlenceRule",
       "sources": [
         {
           "name": "Blackmatrix7",
@@ -255,19 +304,33 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/tiktok",
           "format": "v2fly-domain-list",
           "min_rules": 30
+        },
+        {
+          "name": "SynlenceRule TikTok",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/TikTok/TikTok.list",
+          "format": "loon-list",
+          "min_rules": 31
         }
       ]
     },
     {
       "name": "ChinaMax",
       "output": "rule/ChinaMax.list",
-      "header": "自动合并 Blackmatrix7 主规则 + 域名规则 + Resolve 规则",
+      "header": "自动合并 Blackmatrix7 + SynlenceRule 中国大陆域名与 IP 规则（不含关键词规则）",
       "sources": [
         {
           "name": "Blackmatrix7 ChinaMax",
           "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ChinaMax/ChinaMax.list",
           "format": "loon-list",
-          "min_rules": 12000
+          "min_rules": 12000,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
         },
         {
           "name": "Blackmatrix7 ChinaMax Domain",
@@ -279,14 +342,36 @@
           "name": "Blackmatrix7 ChinaMax Resolve",
           "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ChinaMax/ChinaMax_Resolve.list",
           "format": "loon-list",
-          "min_rules": 12000
+          "min_rules": 12000,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        },
+        {
+          "name": "SynlenceRule ChinaMax",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/ChinaMax/ChinaMax.list",
+          "format": "loon-list",
+          "min_rules": 61834,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
         }
       ]
     },
     {
       "name": "GoogleVoice",
       "output": "rule/GoogleVoice.list",
-      "header": "自动合并自 Blackmatrix7 + Google 官方资料审核补充",
+      "header": "自动合并自 Blackmatrix7 + SynlenceRule + Google 官方资料审核补充",
       "sources": [
         {
           "name": "Blackmatrix7",
@@ -303,6 +388,12 @@
             "DOMAIN",
             "DOMAIN-SUFFIX"
           ]
+        },
+        {
+          "name": "SynlenceRule GoogleVoice",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/GoogleVoice/GoogleVoice.list",
+          "format": "loon-list",
+          "min_rules": 1
         }
       ]
     },
@@ -330,19 +421,31 @@
           "path": "config/supplements/GoogleDrive.list",
           "format": "local-loon-list",
           "min_rules": 3
+        },
+        {
+          "name": "SynlenceRule GoogleDrive",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/GoogleDrive/GoogleDrive.list",
+          "format": "loon-list",
+          "min_rules": 4
         }
       ]
     },
     {
       "name": "GooglePlay",
       "output": "rule/GooglePlay.list",
-      "header": "Google Play 与 Android 应用服务规则",
+      "header": "Google Play 与 Android 应用服务规则，自动合并 v2fly + SynlenceRule",
       "sources": [
         {
           "name": "v2fly google-play",
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-play",
           "format": "v2fly-domain-list",
           "min_rules": 8
+        },
+        {
+          "name": "SynlenceRule GooglePlay",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/GooglePlay/GooglePlay.list",
+          "format": "loon-list",
+          "min_rules": 3
         }
       ]
     },
@@ -377,6 +480,18 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/youtube",
           "format": "v2fly-domain-list",
           "min_rules": 100
+        },
+        {
+          "name": "SynlenceRule YouTube",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/YouTube/YouTube.list",
+          "format": "loon-list",
+          "min_rules": 95
+        },
+        {
+          "name": "SynlenceRule YouTubeMusic",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/YouTubeMusic/YouTubeMusic.list",
+          "format": "loon-list",
+          "min_rules": 2
         }
       ]
     },
@@ -412,13 +527,19 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google",
           "format": "v2fly-domain-list",
           "min_rules": 700
+        },
+        {
+          "name": "SynlenceRule Google",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Google/Google.list",
+          "format": "loon-list",
+          "min_rules": 447
         }
       ]
     },
     {
       "name": "Gemini",
       "output": "rule/Gemini.list",
-      "header": "自动合并自 v2fly + Blackmatrix7",
+      "header": "自动合并自 v2fly + Blackmatrix7 + SynlenceRule",
       "sources": [
         {
           "name": "Blackmatrix7 Gemini",
@@ -455,13 +576,33 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-deepmind",
           "format": "v2fly-domain-list",
           "min_rules": 30
+        },
+        {
+          "name": "SynlenceRule Gemini",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Gemini/Gemini.list",
+          "format": "loon-list",
+          "min_rules": 30
+        },
+        {
+          "name": "VPSDance Google AI",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/google-ai.list",
+          "format": "loon-list",
+          "min_rules": 29,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
         }
       ]
     },
     {
       "name": "Anthropic",
       "output": "rule/Anthropic.list",
-      "header": "自动合并自 v2fly + Blackmatrix7",
+      "header": "自动合并自 v2fly + Blackmatrix7 + SynlenceRule",
       "sources": [
         {
           "name": "Blackmatrix7 Anthropic",
@@ -498,13 +639,33 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/anthropic",
           "format": "v2fly-domain-list",
           "min_rules": 7
+        },
+        {
+          "name": "SynlenceRule Claude",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Claude/Claude.list",
+          "format": "loon-list",
+          "min_rules": 10
+        },
+        {
+          "name": "VPSDance Anthropic",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/anthropic.list",
+          "format": "loon-list",
+          "min_rules": 21,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
         }
       ]
     },
     {
       "name": "OpenAI",
       "output": "rule/OpenAI.list",
-      "header": "自动合并自 v2fly + Blackmatrix7",
+      "header": "自动合并自 v2fly + Blackmatrix7 + SynlenceRule",
       "sources": [
         {
           "name": "Blackmatrix7 OpenAI",
@@ -526,39 +687,71 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/openai",
           "format": "v2fly-domain-list",
           "min_rules": 20
+        },
+        {
+          "name": "SynlenceRule OpenAI",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/OpenAI/OpenAI.list",
+          "format": "loon-list",
+          "min_rules": 23
+        },
+        {
+          "name": "VPSDance OpenAI",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/openai.list",
+          "format": "loon-list",
+          "min_rules": 24,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
         }
       ]
     },
     {
       "name": "Bybit",
       "output": "rule/Bybit.list",
-      "header": "自动合并自 v2fly",
+      "header": "自动合并自 v2fly + SynlenceRule",
       "sources": [
         {
           "name": "v2fly",
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/bybit",
           "format": "v2fly-domain-list",
           "min_rules": 10
+        },
+        {
+          "name": "SynlenceRule Bybit",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Bybit/Bybit.list",
+          "format": "loon-list",
+          "min_rules": 11
         }
       ]
     },
     {
       "name": "Wise",
       "output": "rule/Wise.list",
-      "header": "自动合并自 v2fly",
+      "header": "自动合并自 v2fly + SynlenceRule",
       "sources": [
         {
           "name": "v2fly",
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/wise",
           "format": "v2fly-domain-list",
           "min_rules": 2
+        },
+        {
+          "name": "SynlenceRule Wise",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Wise/Wise.list",
+          "format": "loon-list",
+          "min_rules": 1
         }
       ]
     },
     {
       "name": "OKX",
       "output": "rule/OKX.list",
-      "header": "自动合并自 v2fly + Blackmatrix7",
+      "header": "自动合并自 v2fly + Blackmatrix7 + SynlenceRule",
       "sources": [
         {
           "name": "Blackmatrix7",
@@ -571,13 +764,19 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/okx",
           "format": "v2fly-domain-list",
           "min_rules": 8
+        },
+        {
+          "name": "SynlenceRule OKX",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/OKX/OKX.list",
+          "format": "loon-list",
+          "min_rules": 5
         }
       ]
     },
     {
       "name": "Binance",
       "output": "rule/Binance.list",
-      "header": "自动合并自 v2fly + Blackmatrix7",
+      "header": "自动合并自 v2fly + Blackmatrix7 + SynlenceRule",
       "sources": [
         {
           "name": "Blackmatrix7",
@@ -590,13 +789,19 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/binance",
           "format": "v2fly-domain-list",
           "min_rules": 40
+        },
+        {
+          "name": "SynlenceRule Binance",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Binance/Binance.list",
+          "format": "loon-list",
+          "min_rules": 24
         }
       ]
     },
     {
       "name": "Reddit",
       "output": "rule/Reddit.list",
-      "header": "自动合并自 v2fly + Blackmatrix7",
+      "header": "自动合并自 v2fly + Blackmatrix7 + SynlenceRule",
       "sources": [
         {
           "name": "Blackmatrix7",
@@ -609,13 +814,19 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/reddit",
           "format": "v2fly-domain-list",
           "min_rules": 10
+        },
+        {
+          "name": "SynlenceRule Reddit",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Reddit/Reddit.list",
+          "format": "loon-list",
+          "min_rules": 7
         }
       ]
     },
     {
       "name": "PayPal",
       "output": "rule/PayPal.list",
-      "header": "自动合并自 v2fly + Blackmatrix7",
+      "header": "自动合并自 v2fly + Blackmatrix7 + SynlenceRule",
       "sources": [
         {
           "name": "Blackmatrix7",
@@ -628,13 +839,19 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/paypal",
           "format": "v2fly-domain-list",
           "min_rules": 200
+        },
+        {
+          "name": "SynlenceRule PayPal",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/PayPal/PayPal.list",
+          "format": "loon-list",
+          "min_rules": 124
         }
       ]
     },
     {
       "name": "eBay",
       "output": "rule/eBay.list",
-      "header": "自动合并自 v2fly + Blackmatrix7",
+      "header": "自动合并自 v2fly + Blackmatrix7 + SynlenceRule",
       "sources": [
         {
           "name": "Blackmatrix7",
@@ -647,13 +864,19 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/ebay",
           "format": "v2fly-domain-list",
           "min_rules": 300
+        },
+        {
+          "name": "SynlenceRule eBay",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/eBay/eBay.list",
+          "format": "loon-list",
+          "min_rules": 185
         }
       ]
     },
     {
       "name": "Twitter",
       "output": "rule/Twitter.list",
-      "header": "自动合并自 v2fly + Blackmatrix7",
+      "header": "自动合并自 v2fly + Blackmatrix7 + SynlenceRule",
       "sources": [
         {
           "name": "Blackmatrix7",
@@ -672,36 +895,277 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/twitter",
           "format": "v2fly-domain-list",
           "min_rules": 20
+        },
+        {
+          "name": "SynlenceRule Twitter",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Twitter/Twitter.list",
+          "format": "loon-list",
+          "min_rules": 18
         }
       ]
     },
     {
       "name": "Crypto",
       "output": "rule/Crypto.list",
-      "header": "Binance、Bybit 与 OKX 聚合规则",
+      "header": "Binance、Bybit、OKX 与其他加密货币服务聚合规则",
       "include_services": [
         "Binance",
         "Bybit",
         "OKX"
       ],
-      "sources": []
+      "sources": [
+        {
+          "name": "SynlenceRule Crypto",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Crypto/Crypto.list",
+          "format": "loon-list",
+          "min_rules": 210
+        }
+      ]
     },
     {
       "name": "AI",
       "output": "rule/AI.list",
-      "header": "OpenAI、Anthropic、Gemini 与 Muse/Meta AI 聚合规则",
+      "header": "OpenAI、Anthropic、Gemini、Muse/Meta AI 与其他海外 AI 服务聚合规则",
       "include_services": [
         "OpenAI",
         "Anthropic",
         "Gemini",
-        "MuseAI"
+        "MuseAI",
+        "Perplexity",
+        "Grok",
+        "HuggingFace",
+        "Midjourney",
+        "Suno",
+        "ElevenLabs",
+        "Cursor",
+        "Replicate",
+        "Runway",
+        "OpenRouter",
+        "Groq"
       ],
-      "sources": []
+      "sources": [
+        {
+          "name": "SynlenceRule AI",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/AI/AI.list",
+          "format": "loon-list",
+          "min_rules": 145
+        },
+        {
+          "name": "VPSDance Perplexity",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/perplexity.list",
+          "format": "loon-list",
+          "min_rules": 2,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        },
+        {
+          "name": "VPSDance xAI Grok",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/x-ai.list",
+          "format": "loon-list",
+          "min_rules": 3,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        },
+        {
+          "name": "VPSDance Hugging Face",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/huggingface.list",
+          "format": "loon-list",
+          "min_rules": 1,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        },
+        {
+          "name": "VPSDance Midjourney",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/midjourney.list",
+          "format": "loon-list",
+          "min_rules": 1,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        },
+        {
+          "name": "VPSDance Suno",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/suno.list",
+          "format": "loon-list",
+          "min_rules": 1,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        },
+        {
+          "name": "VPSDance ElevenLabs",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/elevenlabs.list",
+          "format": "loon-list",
+          "min_rules": 2,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        },
+        {
+          "name": "VPSDance Cursor",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/cursor.list",
+          "format": "loon-list",
+          "min_rules": 2,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        },
+        {
+          "name": "VPSDance Replicate",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/replicate.list",
+          "format": "loon-list",
+          "min_rules": 1,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        },
+        {
+          "name": "VPSDance Runway",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/runway.list",
+          "format": "loon-list",
+          "min_rules": 2,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        },
+        {
+          "name": "VPSDance OpenRouter",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/openrouter.list",
+          "format": "loon-list",
+          "min_rules": 1,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        },
+        {
+          "name": "VPSDance Groq",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/groq.list",
+          "format": "loon-list",
+          "min_rules": 1,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        },
+        {
+          "name": "VPSDance Anthropic",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/anthropic.list",
+          "format": "loon-list",
+          "min_rules": 21,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        },
+        {
+          "name": "VPSDance OpenAI",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/openai.list",
+          "format": "loon-list",
+          "min_rules": 24,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        },
+        {
+          "name": "VPSDance Google AI",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/google-ai.list",
+          "format": "loon-list",
+          "min_rules": 29,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        },
+        {
+          "name": "VPSDance Meta AI",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/meta-ai.list",
+          "format": "loon-list",
+          "min_rules": 6,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        }
+      ]
     },
     {
       "name": "MuseAI",
       "output": "rule/MuseAI.list",
-      "header": "Muse 与 Meta AI 专用规则，自动合并自 v2fly + Blackmatrix7",
+      "header": "Muse 与 Meta AI 专用规则，自动合并 v2fly + Blackmatrix7 + SynlenceRule/VPSDance 收窄源与本地补充",
       "sort_rules": true,
       "sources": [
         {
@@ -731,13 +1195,51 @@
           "path": "config/supplements/MuseAI.list",
           "format": "local-loon-list",
           "min_rules": 13
+        },
+        {
+          "name": "SynlenceRule Meta (Muse scoped)",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Meta/Meta.list",
+          "format": "loon-list",
+          "min_rules": 2,
+          "include_domains": [
+            "muse.ai",
+            "meta.ai",
+            "metaaivm.com",
+            "metaaiusercontent.com",
+            "museai.com",
+            "ai.meta.com",
+            "aidemos.meta.com"
+          ]
+        },
+        {
+          "name": "VPSDance Meta AI (Muse scoped)",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/meta-ai.list",
+          "format": "loon-list",
+          "min_rules": 3,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ],
+          "include_domains": [
+            "muse.ai",
+            "meta.ai",
+            "metaaivm.com",
+            "metaaiusercontent.com",
+            "museai.com",
+            "ai.meta.com",
+            "aidemos.meta.com"
+          ]
         }
       ]
     },
     {
       "name": "WhatsApp",
       "output": "rule/WhatsApp.list",
-      "header": "自动合并自 v2fly + Blackmatrix7",
+      "header": "自动合并自 v2fly + Blackmatrix7 + SynlenceRule",
       "sources": [
         {
           "name": "Blackmatrix7",
@@ -756,13 +1258,19 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/whatsapp",
           "format": "v2fly-domain-list",
           "min_rules": 10
+        },
+        {
+          "name": "SynlenceRule Whatsapp",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Whatsapp/Whatsapp.list",
+          "format": "loon-list",
+          "min_rules": 15
         }
       ]
     },
     {
       "name": "Instagram",
       "output": "rule/Instagram.list",
-      "header": "自动合并自 v2fly + Blackmatrix7",
+      "header": "自动合并自 v2fly + Blackmatrix7 + SynlenceRule",
       "sources": [
         {
           "name": "Blackmatrix7",
@@ -775,13 +1283,19 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/instagram",
           "format": "v2fly-domain-list",
           "min_rules": 60
+        },
+        {
+          "name": "SynlenceRule Instagram",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Instagram/Instagram.list",
+          "format": "loon-list",
+          "min_rules": 37
         }
       ]
     },
     {
       "name": "GitHub",
       "output": "rule/GitHub.list",
-      "header": "自动合并自 v2fly + Blackmatrix7",
+      "header": "自动合并自 v2fly + Blackmatrix7 + SynlenceRule",
       "sources": [
         {
           "name": "Blackmatrix7",
@@ -794,13 +1308,19 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/github",
           "format": "v2fly-domain-list",
           "min_rules": 50
+        },
+        {
+          "name": "SynlenceRule GitHub",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/GitHub/GitHub.list",
+          "format": "loon-list",
+          "min_rules": 32
         }
       ]
     },
     {
       "name": "Telegram",
       "output": "rule/Telegram.list",
-      "header": "自动合并自 v2fly + Blackmatrix7",
+      "header": "自动合并自 v2fly + Blackmatrix7 + SynlenceRule",
       "sources": [
         {
           "name": "Blackmatrix7",
@@ -813,6 +1333,12 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/telegram",
           "format": "v2fly-domain-list",
           "min_rules": 15
+        },
+        {
+          "name": "SynlenceRule Telegram",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Telegram/Telegram.list",
+          "format": "loon-list",
+          "min_rules": 25
         }
       ]
     },
@@ -835,6 +1361,804 @@
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/microsoft",
           "format": "v2fly-domain-list",
           "min_rules": 650
+        },
+        {
+          "name": "SynlenceRule Microsoft",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Microsoft/Microsoft.list",
+          "format": "loon-list",
+          "min_rules": 384
+        }
+      ]
+    },
+    {
+      "name": "Netflix",
+      "output": "rule/Netflix.list",
+      "header": "Netflix 流媒体规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Netflix",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Netflix/Netflix.list",
+          "format": "loon-list",
+          "min_rules": 578
+        }
+      ]
+    },
+    {
+      "name": "Disney",
+      "output": "rule/Disney.list",
+      "header": "Disney 与 Disney+ 流媒体规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Disney",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Disney/Disney.list",
+          "format": "loon-list",
+          "min_rules": 117
+        }
+      ]
+    },
+    {
+      "name": "Spotify",
+      "output": "rule/Spotify.list",
+      "header": "Spotify 音乐规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Spotify",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Spotify/Spotify.list",
+          "format": "loon-list",
+          "min_rules": 17
+        }
+      ]
+    },
+    {
+      "name": "Twitch",
+      "output": "rule/Twitch.list",
+      "header": "Twitch 直播规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Twitch",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Twitch/Twitch.list",
+          "format": "loon-list",
+          "min_rules": 24
+        }
+      ]
+    },
+    {
+      "name": "Hulu",
+      "output": "rule/Hulu.list",
+      "header": "Hulu 流媒体规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Hulu",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Hulu/Hulu.list",
+          "format": "loon-list",
+          "min_rules": 29
+        }
+      ]
+    },
+    {
+      "name": "HBO",
+      "output": "rule/HBO.list",
+      "header": "HBO 与 Max 流媒体规则",
+      "sources": [
+        {
+          "name": "SynlenceRule HBO",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/HBO/HBO.list",
+          "format": "loon-list",
+          "min_rules": 46
+        }
+      ]
+    },
+    {
+      "name": "PrimeVideo",
+      "output": "rule/PrimeVideo.list",
+      "header": "Amazon Prime Video 流媒体规则",
+      "sources": [
+        {
+          "name": "SynlenceRule PrimeVideo",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/PrimeVideo/PrimeVideo.list",
+          "format": "loon-list",
+          "min_rules": 16
+        }
+      ]
+    },
+    {
+      "name": "AppleIntelligence",
+      "output": "rule/AppleIntelligence.list",
+      "header": "Apple Intelligence 与 Private Relay 相关规则",
+      "sources": [
+        {
+          "name": "SynlenceRule AppleIntelligence",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/AppleIntelligence/AppleIntelligence.list",
+          "format": "loon-list",
+          "min_rules": 3
+        }
+      ]
+    },
+    {
+      "name": "Facebook",
+      "output": "rule/Facebook.list",
+      "header": "Facebook 与 Meta 社交平台规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Facebook",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Facebook/Facebook.list",
+          "format": "loon-list",
+          "min_rules": 292
+        }
+      ]
+    },
+    {
+      "name": "Discord",
+      "output": "rule/Discord.list",
+      "header": "Discord 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Discord",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Discord/Discord.list",
+          "format": "loon-list",
+          "min_rules": 14
+        }
+      ]
+    },
+    {
+      "name": "Signal",
+      "output": "rule/Signal.list",
+      "header": "Signal 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Signal",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Signal/Signal.list",
+          "format": "loon-list",
+          "min_rules": 4
+        }
+      ]
+    },
+    {
+      "name": "LinkedIn",
+      "output": "rule/LinkedIn.list",
+      "header": "LinkedIn 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule LinkedIn",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/LinkedIn/LinkedIn.list",
+          "format": "loon-list",
+          "min_rules": 6
+        }
+      ]
+    },
+    {
+      "name": "Pinterest",
+      "output": "rule/Pinterest.list",
+      "header": "Pinterest 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Pinterest",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Pinterest/Pinterest.list",
+          "format": "loon-list",
+          "min_rules": 26
+        }
+      ]
+    },
+    {
+      "name": "Snap",
+      "output": "rule/Snap.list",
+      "header": "Snapchat 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Snap",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Snap/Snap.list",
+          "format": "loon-list",
+          "min_rules": 4
+        }
+      ]
+    },
+    {
+      "name": "Zoom",
+      "output": "rule/Zoom.list",
+      "header": "Zoom 会议规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Zoom",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Zoom/Zoom.list",
+          "format": "loon-list",
+          "min_rules": 2
+        }
+      ]
+    },
+    {
+      "name": "Slack",
+      "output": "rule/Slack.list",
+      "header": "Slack 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Slack",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Slack/Slack.list",
+          "format": "loon-list",
+          "min_rules": 5
+        }
+      ]
+    },
+    {
+      "name": "Notion",
+      "output": "rule/Notion.list",
+      "header": "Notion 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Notion",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Notion/Notion.list",
+          "format": "loon-list",
+          "min_rules": 4
+        }
+      ]
+    },
+    {
+      "name": "Dropbox",
+      "output": "rule/Dropbox.list",
+      "header": "Dropbox 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Dropbox",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Dropbox/Dropbox.list",
+          "format": "loon-list",
+          "min_rules": 12
+        }
+      ]
+    },
+    {
+      "name": "OneDrive",
+      "output": "rule/OneDrive.list",
+      "header": "OneDrive 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule OneDrive",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/OneDrive/OneDrive.list",
+          "format": "loon-list",
+          "min_rules": 11
+        }
+      ]
+    },
+    {
+      "name": "Adobe",
+      "output": "rule/Adobe.list",
+      "header": "Adobe 全家桶与 Creative Cloud 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Adobe",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Adobe/Adobe.list",
+          "format": "loon-list",
+          "min_rules": 72
+        }
+      ]
+    },
+    {
+      "name": "Figma",
+      "output": "rule/Figma.list",
+      "header": "Figma 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Figma",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Figma/Figma.list",
+          "format": "loon-list",
+          "min_rules": 1
+        }
+      ]
+    },
+    {
+      "name": "GitLab",
+      "output": "rule/GitLab.list",
+      "header": "GitLab 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule GitLab",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/GitLab/GitLab.list",
+          "format": "loon-list",
+          "min_rules": 3
+        }
+      ]
+    },
+    {
+      "name": "Docker",
+      "output": "rule/Docker.list",
+      "header": "Docker 与容器镜像规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Docker",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Docker/Docker.list",
+          "format": "loon-list",
+          "min_rules": 5
+        }
+      ]
+    },
+    {
+      "name": "Wikipedia",
+      "output": "rule/Wikipedia.list",
+      "header": "Wikipedia 与 Wikimedia 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Wikipedia",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Wikipedia/Wikipedia.list",
+          "format": "loon-list",
+          "min_rules": 6
+        }
+      ]
+    },
+    {
+      "name": "Shopify",
+      "output": "rule/Shopify.list",
+      "header": "Shopify 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Shopify",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Shopify/Shopify.list",
+          "format": "loon-list",
+          "min_rules": 4
+        }
+      ]
+    },
+    {
+      "name": "Steam",
+      "output": "rule/Steam.list",
+      "header": "Steam 与 Valve 游戏规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Steam",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Steam/Steam.list",
+          "format": "loon-list",
+          "min_rules": 40
+        }
+      ]
+    },
+    {
+      "name": "Epic",
+      "output": "rule/Epic.list",
+      "header": "Epic Games 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Epic",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Epic/Epic.list",
+          "format": "loon-list",
+          "min_rules": 7
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "output": "rule/PlayStation.list",
+      "header": "PlayStation 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule PlayStation",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/PlayStation/PlayStation.list",
+          "format": "loon-list",
+          "min_rules": 2
+        }
+      ]
+    },
+    {
+      "name": "Xbox",
+      "output": "rule/Xbox.list",
+      "header": "Xbox 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Xbox",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Xbox/Xbox.list",
+          "format": "loon-list",
+          "min_rules": 24
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "output": "rule/Nintendo.list",
+      "header": "Nintendo 任天堂规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Nintendo",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Nintendo/Nintendo.list",
+          "format": "loon-list",
+          "min_rules": 65
+        }
+      ],
+      "exclude_sources": [
+        {
+          "name": "Nintendo non-ASCII IDN boundary",
+          "path": "config/supplements/NintendoExcluded.list",
+          "format": "local-loon-list",
+          "min_rules": 2
+        }
+      ]
+    },
+    {
+      "name": "Blizzard",
+      "output": "rule/Blizzard.list",
+      "header": "Blizzard 暴雪与 Battle.net 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Blizzard",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Blizzard/Blizzard.list",
+          "format": "loon-list",
+          "min_rules": 32
+        }
+      ]
+    },
+    {
+      "name": "Roblox",
+      "output": "rule/Roblox.list",
+      "header": "Roblox 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Roblox",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Roblox/Roblox.list",
+          "format": "loon-list",
+          "min_rules": 25
+        }
+      ]
+    },
+    {
+      "name": "Amazon",
+      "output": "rule/Amazon.list",
+      "header": "Amazon 与 AWS 规则（不含 CloudFront/Amazonaws 共享父域）",
+      "sources": [
+        {
+          "name": "SynlenceRule Amazon",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Amazon/Amazon.list",
+          "format": "loon-list",
+          "min_rules": 130
+        }
+      ],
+      "exclude_sources": [
+        {
+          "name": "Amazon shared CDN boundary",
+          "path": "config/supplements/AmazonExcluded.list",
+          "format": "local-loon-list",
+          "min_rules": 3
+        }
+      ]
+    },
+    {
+      "name": "Airbnb",
+      "output": "rule/Airbnb.list",
+      "header": "Airbnb 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Airbnb",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Airbnb/Airbnb.list",
+          "format": "loon-list",
+          "min_rules": 41
+        }
+      ]
+    },
+    {
+      "name": "Stripe",
+      "output": "rule/Stripe.list",
+      "header": "Stripe 支付规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Stripe",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Stripe/Stripe.list",
+          "format": "loon-list",
+          "min_rules": 5
+        }
+      ]
+    },
+    {
+      "name": "Perplexity",
+      "output": "rule/Perplexity.list",
+      "header": "Perplexity AI 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Perplexity",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Perplexity/Perplexity.list",
+          "format": "loon-list",
+          "min_rules": 2
+        },
+        {
+          "name": "VPSDance Perplexity",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/perplexity.list",
+          "format": "loon-list",
+          "min_rules": 2,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Grok",
+      "output": "rule/Grok.list",
+      "header": "xAI Grok 规则",
+      "sources": [
+        {
+          "name": "VPSDance xAI Grok",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/x-ai.list",
+          "format": "loon-list",
+          "min_rules": 3,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HuggingFace",
+      "output": "rule/HuggingFace.list",
+      "header": "Hugging Face 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Huggingface",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Huggingface/Huggingface.list",
+          "format": "loon-list",
+          "min_rules": 1
+        },
+        {
+          "name": "VPSDance Hugging Face",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/huggingface.list",
+          "format": "loon-list",
+          "min_rules": 1,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Midjourney",
+      "output": "rule/Midjourney.list",
+      "header": "Midjourney 规则",
+      "sources": [
+        {
+          "name": "VPSDance Midjourney",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/midjourney.list",
+          "format": "loon-list",
+          "min_rules": 1,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Suno",
+      "output": "rule/Suno.list",
+      "header": "Suno AI 音乐规则",
+      "sources": [
+        {
+          "name": "VPSDance Suno",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/suno.list",
+          "format": "loon-list",
+          "min_rules": 1,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ElevenLabs",
+      "output": "rule/ElevenLabs.list",
+      "header": "ElevenLabs AI 语音规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Elevenlabs",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Elevenlabs/Elevenlabs.list",
+          "format": "loon-list",
+          "min_rules": 1
+        },
+        {
+          "name": "VPSDance ElevenLabs",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/elevenlabs.list",
+          "format": "loon-list",
+          "min_rules": 2,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cursor",
+      "output": "rule/Cursor.list",
+      "header": "Cursor AI 编程规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Cursor",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Cursor/Cursor.list",
+          "format": "loon-list",
+          "min_rules": 2
+        },
+        {
+          "name": "VPSDance Cursor",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/cursor.list",
+          "format": "loon-list",
+          "min_rules": 2,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DeepSeek",
+      "output": "rule/DeepSeek.list",
+      "header": "DeepSeek 规则（国内 AI，未并入 AI 聚合表）",
+      "sources": [
+        {
+          "name": "VPSDance DeepSeek",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/deepseek.list",
+          "format": "loon-list",
+          "min_rules": 1,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Replicate",
+      "output": "rule/Replicate.list",
+      "header": "Replicate AI 平台规则",
+      "sources": [
+        {
+          "name": "VPSDance Replicate",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/replicate.list",
+          "format": "loon-list",
+          "min_rules": 1,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Runway",
+      "output": "rule/Runway.list",
+      "header": "Runway AI 视频规则",
+      "sources": [
+        {
+          "name": "VPSDance Runway",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/runway.list",
+          "format": "loon-list",
+          "min_rules": 2,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OpenRouter",
+      "output": "rule/OpenRouter.list",
+      "header": "OpenRouter AI 聚合 API 规则",
+      "sources": [
+        {
+          "name": "VPSDance OpenRouter",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/openrouter.list",
+          "format": "loon-list",
+          "min_rules": 1,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Groq",
+      "output": "rule/Groq.list",
+      "header": "Groq AI 推理规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Groq",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Groq/Groq.list",
+          "format": "loon-list",
+          "min_rules": 1
+        },
+        {
+          "name": "VPSDance Groq",
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/groq.list",
+          "format": "loon-list",
+          "min_rules": 1,
+          "include_types": [
+            "DOMAIN",
+            "DOMAIN-SUFFIX",
+            "USER-AGENT",
+            "IP-ASN",
+            "IP-CIDR",
+            "IP-CIDR6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cloudflare",
+      "output": "rule/Cloudflare.list",
+      "header": "Cloudflare 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Cloudflare",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Cloudflare/Cloudflare.list",
+          "format": "loon-list",
+          "min_rules": 49
+        }
+      ]
+    },
+    {
+      "name": "Azure",
+      "output": "rule/Azure.list",
+      "header": "Microsoft Azure 云服务规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Azure",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Azure/Azure.list",
+          "format": "loon-list",
+          "min_rules": 75
+        }
+      ]
+    },
+    {
+      "name": "Tailscale",
+      "output": "rule/Tailscale.list",
+      "header": "Tailscale 规则",
+      "sources": [
+        {
+          "name": "SynlenceRule Tailscale",
+          "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/Tailscale/Tailscale.list",
+          "format": "loon-list",
+          "min_rules": 1
         }
       ]
     }

@@ -1,0 +1,6 @@
+# DeepSeek 规则（国内 AI，未并入 AI 聚合表）
+# 自动更新时间: 2026-12-25 10:46:29 UTC
+# 总规则数: 2
+
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,deepseeksvc.com

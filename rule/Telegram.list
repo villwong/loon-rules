@@ -1,6 +1,6 @@
-# 自动合并自 v2fly + Blackmatrix7
-# 自动更新时间: 2026-09-20 17:50:37 UTC
-# 总规则数: 43
+# 自动合并自 v2fly + Blackmatrix7 + SynlenceRule
+# 自动更新时间: 2026-12-25 10:46:29 UTC
+# 总规则数: 50
 
 DOMAIN,api.imem.app
 DOMAIN,api.swiftgram.app
@@ -45,3 +45,10 @@ IP-CIDR6,2a0a:f280::/29,no-resolve
 DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,ton.org
 DOMAIN-SUFFIX,toncenter.com
+DOMAIN,api.iturrit.com
+DOMAIN-SUFFIX,nicegram.app
+DOMAIN-SUFFIX,tgstat.com
+DOMAIN-KEYWORD,telegram
+IP-CIDR,91.105.192.0/23,no-resolve
+IP-CIDR,95.161.64.0/20,no-resolve
+IP-CIDR,185.76.151.0/24,no-resolve

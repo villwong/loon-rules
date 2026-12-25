@@ -1,0 +1,7 @@
+# Hugging Face 规则
+# 自动更新时间: 2026-12-25 10:46:29 UTC
+# 总规则数: 3
+
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,hf.space
+DOMAIN-SUFFIX,huggingface.co
