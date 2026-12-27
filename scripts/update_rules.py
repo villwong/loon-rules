@@ -108,7 +108,7 @@ class PreparedService:
     excluded_rules: int = 0
 
 
-def download_text(url: str, attempts: int = 3, timeout: int = 30) -> str:
+def download_text(url: str, attempts: int = 6, timeout: int = 30) -> str:
     """Download UTF-8 text with bounded retries."""
     request = urllib.request.Request(
         url,
