@@ -1,6 +1,6 @@
 # OpenAI、Anthropic、Gemini、Muse/Meta AI 与其他海外 AI 服务聚合规则
-# 自动更新时间: 2026-12-26 04:27:00 UTC
-# 总规则数: 368
+# 自动更新时间: 2026-12-28 15:29:20 UTC
+# 总规则数: 370
 
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
@@ -335,6 +335,8 @@ DOMAIN,js.stripe.com
 DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN,aisandbox-pa-webchannel.clients6.google.com
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN,stitch.googleapis.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN,ai.developer.meta.com
 DOMAIN,developer.meta.com
 DOMAIN,llama.developer.meta.com

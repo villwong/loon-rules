@@ -1,6 +1,6 @@
 # 自动合并自 v2fly + Blackmatrix7 + SynlenceRule
-# 自动更新时间: 2026-12-26 04:27:00 UTC
-# 总规则数: 70
+# 自动更新时间: 2026-12-28 15:29:20 UTC
+# 总规则数: 72
 
 DOMAIN,ai.google.dev
 DOMAIN,alkalimakersuite-pa.clients6.google.com
@@ -69,6 +69,8 @@ DOMAIN-SUFFIX,labs.google.com
 DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,opal.google.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,aisandbox-pa-webchannel.clients6.google.com
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
