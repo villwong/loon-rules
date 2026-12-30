@@ -1,6 +1,6 @@
 # Microsoft Azure 云服务规则
-# 自动更新时间: 2026-12-25 10:46:29 UTC
-# 总规则数: 151
+# 自动更新时间: 2026-12-30 04:52:38 UTC
+# 总规则数: 153
 
 DOMAIN,azure.microsoft.com
 DOMAIN,azuremarketplace.microsoft.com
@@ -78,6 +78,7 @@ DOMAIN-SUFFIX,azurecosmosdb.info
 DOMAIN-SUFFIX,azurecosmosdb.net
 DOMAIN-SUFFIX,azurecr-test.cn
 DOMAIN-SUFFIX,azurecr.cn
+DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,azuredatabricks.net
 DOMAIN-SUFFIX,azuredevopslaunch.com
 DOMAIN-SUFFIX,azuredigitaltwin.com
@@ -120,6 +121,7 @@ DOMAIN-SUFFIX,cosmosdb.net
 DOMAIN-SUFFIX,devopsms.com
 DOMAIN-SUFFIX,gotcosmos.com
 DOMAIN-SUFFIX,hdinsightservices.cn
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,management-azure-devices-int.net
 DOMAIN-SUFFIX,management-azure-devices-provisioning.cn
 DOMAIN-SUFFIX,management-azure-devices.cn

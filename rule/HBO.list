@@ -1,7 +1,8 @@
 # HBO 与 Max 流媒体规则
-# 自动更新时间: 2026-12-25 10:46:29 UTC
-# 总规则数: 92
+# 自动更新时间: 2026-12-30 04:52:38 UTC
+# 总规则数: 93
 
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net
 DOMAIN-SUFFIX,beforeigners.com
 DOMAIN-SUFFIX,brightline.tv

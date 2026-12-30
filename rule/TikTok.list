@@ -1,6 +1,6 @@
 # 自动合并自 v2fly + Blackmatrix7 + SynlenceRule
-# 自动更新时间: 2026-12-25 10:46:28 UTC
-# 总规则数: 66
+# 自动更新时间: 2026-12-30 04:52:38 UTC
+# 总规则数: 70
 
 DOMAIN,lf16-effectcdn.byteeffecttos-g.com
 DOMAIN,lf16-pkgcdn.pitaya-clientai.com
@@ -64,6 +64,10 @@ DOMAIN,roovza-launches.appsflyersdk.com
 DOMAIN,roovza.inapps.appsflyersdk.com
 DOMAIN,roovza.launches.appsflyersdk.com
 DOMAIN,roovza.skadsdk.appsflyersdk.com
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN-SUFFIX,ads-sg.tiktok.com
+DOMAIN-SUFFIX,ads.tiktok.com
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,capcutcdn-us.com
 DOMAIN-KEYWORD,-tiktokcdn-com

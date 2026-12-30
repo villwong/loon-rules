@@ -1,6 +1,6 @@
 # 自动合并 Blackmatrix7 + SynlenceRule 中国大陆域名与 IP 规则（不含关键词规则）
-# 自动更新时间: 2026-12-25 10:46:28 UTC
-# 总规则数: 146041
+# 自动更新时间: 2026-12-30 04:52:38 UTC
+# 总规则数: 146060
 
 DOMAIN-SUFFIX,cn
 DOMAIN-SUFFIX,ms
@@ -136050,6 +136050,10 @@ DOMAIN-SUFFIX,aliyunvip.com
 DOMAIN-SUFFIX,aliziku.com
 DOMAIN-SUFFIX,allawnofs.com
 DOMAIN-SUFFIX,alldk.com
+DOMAIN-SUFFIX,allsaints.group
+DOMAIN-SUFFIX,allsaints.site
+DOMAIN-SUFFIX,allsaints.tv
+DOMAIN-SUFFIX,allsaintsm.com
 DOMAIN-SUFFIX,allyes.com
 DOMAIN-SUFFIX,aloys233.top
 DOMAIN-SUFFIX,amap.net
@@ -136096,6 +136100,9 @@ DOMAIN-SUFFIX,aroychmdcl.cc
 DOMAIN-SUFFIX,artanthropology.com
 DOMAIN-SUFFIX,artd.pro
 DOMAIN-SUFFIX,as.mr
+DOMAIN-SUFFIX,asofme.com
+DOMAIN-SUFFIX,asofone.com
+DOMAIN-SUFFIX,asofone.xyz
 DOMAIN-SUFFIX,assets.razerzone.com
 DOMAIN-SUFFIX,assets2.razerzone.com
 DOMAIN-SUFFIX,astrobox.online
@@ -136116,6 +136123,7 @@ DOMAIN-SUFFIX,b675211.com
 DOMAIN-SUFFIX,badapple.pro
 DOMAIN-SUFFIX,baful.net
 DOMAIN-SUFFIX,baidustatic.com
+DOMAIN-SUFFIX,baiduyijian.com
 DOMAIN-SUFFIX,baifendian.com
 DOMAIN-SUFFIX,baihuwang.com
 DOMAIN-SUFFIX,baijiaqifu.com
@@ -136216,6 +136224,7 @@ DOMAIN-SUFFIX,cc-gateway.com
 DOMAIN-SUFFIX,cc44dd.com
 DOMAIN-SUFFIX,cctianhong.com
 DOMAIN-SUFFIX,cctvhdmi.com
+DOMAIN-SUFFIX,cddyjy.com
 DOMAIN-SUFFIX,cdhcedu.com
 DOMAIN-SUFFIX,cdn-gw-dv.vip
 DOMAIN-SUFFIX,cdn.angruo.com
@@ -136229,6 +136238,7 @@ DOMAIN-SUFFIX,cfysoft.cc
 DOMAIN-SUFFIX,cgcg01010ht.com
 DOMAIN-SUFFIX,cgcg01060ht.com
 DOMAIN-SUFFIX,cge.cc
+DOMAIN-SUFFIX,cgsan.com
 DOMAIN-SUFFIX,chance-ad.com
 DOMAIN-SUFFIX,changhong110.com
 DOMAIN-SUFFIX,chaodingjizhi.com
@@ -136340,6 +136350,7 @@ DOMAIN-SUFFIX,cuzkeplox.com
 DOMAIN-SUFFIX,cxkjgs8672.com
 DOMAIN-SUFFIX,cyberpig.tech
 DOMAIN-SUFFIX,cydiabc.top
+DOMAIN-SUFFIX,cysuo.com
 DOMAIN-SUFFIX,czzdpb.com
 DOMAIN-SUFFIX,d7gd.com
 DOMAIN-SUFFIX,dabaicai.com
@@ -136414,6 +136425,7 @@ DOMAIN-SUFFIX,dongdong.world
 DOMAIN-SUFFIX,dongmansoft.com
 DOMAIN-SUFFIX,dopa.com
 DOMAIN-SUFFIX,doremi.ink
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doudouguo.com
 DOMAIN-SUFFIX,doudouknot.com
@@ -136940,6 +136952,7 @@ DOMAIN-SUFFIX,kanturj.com
 DOMAIN-SUFFIX,kanv7k.live
 DOMAIN-SUFFIX,kbser.com
 DOMAIN-SUFFIX,kcallme.com
+DOMAIN-SUFFIX,kdgalaxy.com
 DOMAIN-SUFFIX,kdhaf.com
 DOMAIN-SUFFIX,kdmao.com
 DOMAIN-SUFFIX,kehuduan.com
@@ -137060,6 +137073,7 @@ DOMAIN-SUFFIX,logoshejishi.com
 DOMAIN-SUFFIX,loong1.com
 DOMAIN-SUFFIX,looyu.com
 DOMAIN-SUFFIX,lotuseed.com
+DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,lovfp.com
 DOMAIN-SUFFIX,lowpowersemi.com
 DOMAIN-SUFFIX,lp1901.com
@@ -137126,6 +137140,7 @@ DOMAIN-SUFFIX,meitustat.com
 DOMAIN-SUFFIX,meizgd.com
 DOMAIN-SUFFIX,mengfen.com
 DOMAIN-SUFFIX,menghailaw.com
+DOMAIN-SUFFIX,mengtuoshi.wang
 DOMAIN-SUFFIX,metaversemolecule.com
 DOMAIN-SUFFIX,mfosunhani.com
 DOMAIN-SUFFIX,mfpt8g.com
@@ -137363,6 +137378,7 @@ DOMAIN-SUFFIX,qcjslm.com
 DOMAIN-SUFFIX,qcly.com
 DOMAIN-SUFFIX,qh7ptb6mc.com
 DOMAIN-SUFFIX,qhupdate.com
+DOMAIN-SUFFIX,qianwenaiapi.com
 DOMAIN-SUFFIX,qianyuanshutou.com
 DOMAIN-SUFFIX,qichexin.com
 DOMAIN-SUFFIX,qifake.com
@@ -137383,6 +137399,7 @@ DOMAIN-SUFFIX,qling.com
 DOMAIN-SUFFIX,qoder.sh
 DOMAIN-SUFFIX,qooic.com
 DOMAIN-SUFFIX,qpmcn.com
+DOMAIN-SUFFIX,qq.wang
 DOMAIN-SUFFIX,qq937.com
 DOMAIN-SUFFIX,qqq937.com
 DOMAIN-SUFFIX,qqx.me
@@ -137632,6 +137649,7 @@ DOMAIN-SUFFIX,tctask.com
 DOMAIN-SUFFIX,tddmp.com
 DOMAIN-SUFFIX,tecunonline.com
 DOMAIN-SUFFIX,tehd2r.com
+DOMAIN-SUFFIX,tencentcloudmaas.com
 DOMAIN-SUFFIX,tencentdi.com
 DOMAIN-SUFFIX,tencentmaas.com
 DOMAIN-SUFFIX,tencentmind.com
@@ -137732,6 +137750,7 @@ DOMAIN-SUFFIX,tvustream.com
 DOMAIN-SUFFIX,twcczhu.com
 DOMAIN-SUFFIX,twh5.com
 DOMAIN-SUFFIX,twzui6.com
+DOMAIN-SUFFIX,txidc.wang
 DOMAIN-SUFFIX,txie.club
 DOMAIN-SUFFIX,txssysp.com
 DOMAIN-SUFFIX,txtxr.com

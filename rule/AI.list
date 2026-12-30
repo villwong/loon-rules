@@ -1,6 +1,6 @@
 # OpenAI、Anthropic、Gemini、Muse/Meta AI 与其他海外 AI 服务聚合规则
-# 自动更新时间: 2026-12-28 15:29:20 UTC
-# 总规则数: 370
+# 自动更新时间: 2026-12-30 04:52:38 UTC
+# 总规则数: 374
 
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
@@ -66,6 +66,7 @@ DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,production.museai.com
 DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN,stitch.googleapis.com
 DOMAIN,sydney.bing.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
@@ -174,6 +175,7 @@ DOMAIN-SUFFIX,gemini.gstatic.com
 DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grazie.aws.intellij.net
 DOMAIN-SUFFIX,grok.com
@@ -262,6 +264,7 @@ DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,spicywriter.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,suno.ai
 DOMAIN-SUFFIX,suno.com
@@ -334,9 +337,10 @@ DOMAIN,api.statsig.com
 DOMAIN,js.stripe.com
 DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN,aisandbox-pa-webchannel.clients6.google.com
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+DOMAIN,jetski-webchannel.googleapis.com
+DOMAIN,lh3.googleusercontent.com
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
-DOMAIN,stitch.googleapis.com
-DOMAIN-SUFFIX,stitch.google.com
 DOMAIN,ai.developer.meta.com
 DOMAIN,developer.meta.com
 DOMAIN,llama.developer.meta.com

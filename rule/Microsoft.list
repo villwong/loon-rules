@@ -1,5 +1,5 @@
 # Microsoft 全生态规则，包含 GitHub 子表
-# 自动更新时间: 2026-12-25 10:46:29 UTC
+# 自动更新时间: 2026-12-30 04:54:23 UTC
 # 总规则数: 879
 
 DOMAIN,vsmarketplacebadge.apphb.com
@@ -675,9 +675,10 @@ USER-AGENT,OneDrive*
 USER-AGENT,OneDriveiOSApp*
 DOMAIN-SUFFIX,azure-api.net
 DOMAIN-SUFFIX,azure-mobile.cn
+DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,azureedge.us
 DOMAIN-SUFFIX,azurestaticapps.net
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,playfab.com
 DOMAIN-SUFFIX,playfabapi.com
 DOMAIN-SUFFIX,sovcloud-mx.cn
@@ -703,8 +704,6 @@ DOMAIN-SUFFIX,azchcdnp.com
 DOMAIN-SUFFIX,azchcdnq.com
 DOMAIN-SUFFIX,azchcdnr.com
 DOMAIN-SUFFIX,azchcdns.com
-DOMAIN,dc.applicationinsights.azure.com
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN-SUFFIX,azure-dns-1.cn
 DOMAIN-SUFFIX,azure-dns-2.cn
 DOMAIN-SUFFIX,azure-dns-3.cn
@@ -715,6 +714,7 @@ DOMAIN-SUFFIX,azure-dns-7.cn
 DOMAIN-SUFFIX,azure-dns-8.cn
 DOMAIN-SUFFIX,azure-dns-9.cn
 DOMAIN-SUFFIX,azure-dns-10.cn
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,bingparachute.com
 DOMAIN-SUFFIX,bingstatic.com
 DOMAIN-SUFFIX,copilot-stg.com

@@ -1307,13 +1307,19 @@
           "name": "v2fly",
           "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/github",
           "format": "v2fly-domain-list",
-          "min_rules": 50
+          "min_rules": 35
         },
         {
           "name": "SynlenceRule GitHub",
           "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Loon/GitHub/GitHub.list",
           "format": "loon-list",
           "min_rules": 32
+        },
+        {
+          "name": "GitHub release blob supplement",
+          "path": "config/supplements/GitHubBlob.list",
+          "format": "local-loon-list",
+          "min_rules": 20
         }
       ]
     },

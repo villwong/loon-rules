@@ -1,6 +1,6 @@
 # Binance、Bybit、OKX 与其他加密货币服务聚合规则
-# 自动更新时间: 2026-12-25 10:46:29 UTC
-# 总规则数: 423
+# 自动更新时间: 2026-12-30 04:52:38 UTC
+# 总规则数: 424
 
 DOMAIN,bybit-exchange.github.io
 DOMAIN,bybit.ada.support
@@ -305,6 +305,7 @@ DOMAIN-SUFFIX,mexcsensors.com
 DOMAIN-SUFFIX,mocortech.com
 DOMAIN-SUFFIX,myetherwallet.com
 DOMAIN-SUFFIX,mytokenapi.com
+DOMAIN-SUFFIX,nano.org
 DOMAIN-SUFFIX,nansen.ai
 DOMAIN-SUFFIX,nexo.com
 DOMAIN-SUFFIX,nexo.io
