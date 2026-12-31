@@ -1,6 +1,6 @@
 # 自动合并 Blackmatrix7 + SynlenceRule 中国大陆域名与 IP 规则（不含关键词规则）
-# 自动更新时间: 2026-12-30 04:52:38 UTC
-# 总规则数: 146060
+# 自动更新时间: 2026-12-31 13:50:53 UTC
+# 总规则数: 146073
 
 DOMAIN-SUFFIX,cn
 DOMAIN-SUFFIX,ms
@@ -136155,6 +136155,7 @@ DOMAIN-SUFFIX,bianxian.com
 DOMAIN-SUFFIX,bianxianmao.com
 DOMAIN-SUFFIX,biddingx.com
 DOMAIN-SUFFIX,bidtoolads.com
+DOMAIN-SUFFIX,bigdataxy.com
 DOMAIN-SUFFIX,billionfocus.com
 DOMAIN-SUFFIX,bingimg.xyz
 DOMAIN-SUFFIX,biqugeabc.com
@@ -136220,6 +136221,7 @@ DOMAIN-SUFFIX,caomeixz7.xyz
 DOMAIN-SUFFIX,car-vacation.com
 DOMAIN-SUFFIX,cardinfolink.net
 DOMAIN-SUFFIX,cartx.cloud
+DOMAIN-SUFFIX,catarc.tech
 DOMAIN-SUFFIX,cc-gateway.com
 DOMAIN-SUFFIX,cc44dd.com
 DOMAIN-SUFFIX,cctianhong.com
@@ -136488,6 +136490,7 @@ DOMAIN-SUFFIX,ergeapp.com
 DOMAIN-SUFFIX,eufycn.com
 DOMAIN-SUFFIX,evyy.net
 DOMAIN-SUFFIX,eyosc.com
+DOMAIN-SUFFIX,ezijing.com
 DOMAIN-SUFFIX,f2zd.com
 DOMAIN-SUFFIX,fancyapi.com
 DOMAIN-SUFFIX,fancydmp.com
@@ -136800,6 +136803,7 @@ DOMAIN-SUFFIX,ieeod0.com
 DOMAIN-SUFFIX,iemiq.com
 DOMAIN-SUFFIX,ietheivaicai.com
 DOMAIN-SUFFIX,ifawj9hvvl.com
+DOMAIN-SUFFIX,iflypix.com
 DOMAIN-SUFFIX,iflytck.com
 DOMAIN-SUFFIX,igehuo.com
 DOMAIN-SUFFIX,igetui.com
@@ -136952,6 +136956,7 @@ DOMAIN-SUFFIX,kanturj.com
 DOMAIN-SUFFIX,kanv7k.live
 DOMAIN-SUFFIX,kbser.com
 DOMAIN-SUFFIX,kcallme.com
+DOMAIN-SUFFIX,kdfpy.com
 DOMAIN-SUFFIX,kdgalaxy.com
 DOMAIN-SUFFIX,kdhaf.com
 DOMAIN-SUFFIX,kdmao.com
@@ -136967,6 +136972,8 @@ DOMAIN-SUFFIX,kfd3sm2c.com
 DOMAIN-SUFFIX,kickoffo.site
 DOMAIN-SUFFIX,kiees.com
 DOMAIN-SUFFIX,kimi-bot.com
+DOMAIN-SUFFIX,kingdeect.com
+DOMAIN-SUFFIX,kingdeepay.com
 DOMAIN-SUFFIX,kingfeer.com
 DOMAIN-SUFFIX,kingkong-corp.com
 DOMAIN-SUFFIX,kivo.fun
@@ -137160,6 +137167,7 @@ DOMAIN-SUFFIX,mindmapper.cc
 DOMAIN-SUFFIX,minekuai.com
 DOMAIN-SUFFIX,minesage.com
 DOMAIN-SUFFIX,minghui.com
+DOMAIN-SUFFIX,mingluji.com
 DOMAIN-SUFFIX,misaka-net.top
 DOMAIN-SUFFIX,misoso.cc
 DOMAIN-SUFFIX,mixjia233.com
@@ -137569,6 +137577,7 @@ DOMAIN-SUFFIX,soua.com
 DOMAIN-SUFFIX,souid.com
 DOMAIN-SUFFIX,space-pek4.welink.web03.huawei.akadns99.net
 DOMAIN-SUFFIX,spjiance.com
+DOMAIN-SUFFIX,spsspro.com
 DOMAIN-SUFFIX,spst1.com
 DOMAIN-SUFFIX,spst2.com
 DOMAIN-SUFFIX,ssgcjy.com
@@ -137950,6 +137959,7 @@ DOMAIN-SUFFIX,xdrig.com
 DOMAIN-SUFFIX,xdwh-inst.com
 DOMAIN-SUFFIX,xdyjt.com
 DOMAIN-SUFFIX,xesim.cc
+DOMAIN-SUFFIX,xfb365.com
 DOMAIN-SUFFIX,xfztgxt.com
 DOMAIN-SUFFIX,xgzb.top
 DOMAIN-SUFFIX,xhair.pro
@@ -138018,6 +138028,7 @@ DOMAIN-SUFFIX,xukou.net
 DOMAIN-SUFFIX,xulizui6.com
 DOMAIN-SUFFIX,xunan.com
 DOMAIN-SUFFIX,xunfan.net
+DOMAIN-SUFFIX,xunfeihealthcare.com
 DOMAIN-SUFFIX,xunma.xyz
 DOMAIN-SUFFIX,xvhttu3c9.com
 DOMAIN-SUFFIX,xwcm.net
@@ -138097,6 +138108,7 @@ DOMAIN-SUFFIX,ynztzh.com
 DOMAIN-SUFFIX,yodo1.com
 DOMAIN-SUFFIX,yojoy.mobi
 DOMAIN-SUFFIX,yojoy.vip
+DOMAIN-SUFFIX,yonsuite.com
 DOMAIN-SUFFIX,yooli.com
 DOMAIN-SUFFIX,yoouxuan.com
 DOMAIN-SUFFIX,yoplay.hk
@@ -138128,6 +138140,7 @@ DOMAIN-SUFFIX,yueyouqu.com
 DOMAIN-SUFFIX,yujianai520.com
 DOMAIN-SUFFIX,yumimobi.com
 DOMAIN-SUFFIX,yunchen888.com
+DOMAIN-SUFFIX,yundeeiot.com
 DOMAIN-SUFFIX,yundouxueyuan.com
 DOMAIN-SUFFIX,yungengxincd.com
 DOMAIN-SUFFIX,yunjiasu.com

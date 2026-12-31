@@ -1,6 +1,6 @@
 # Blizzard 暴雪与 Battle.net 规则
-# 自动更新时间: 2026-12-25 10:46:29 UTC
-# 总规则数: 64
+# 自动更新时间: 2026-12-31 13:50:53 UTC
+# 总规则数: 65
 
 DOMAIN-SUFFIX,battle.net
 DOMAIN-SUFFIX,battlenet.com
@@ -18,6 +18,7 @@ DOMAIN-SUFFIX,blzddistkr1-a.akamaihd.net
 DOMAIN-SUFFIX,blzmedia-a.akamaihd.net
 DOMAIN-SUFFIX,blznav.akamaized.net
 DOMAIN-SUFFIX,blzstatic.cn
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN-SUFFIX,bnet.163.com
 DOMAIN-SUFFIX,bnetcmsus-a.akamaihd.net
 DOMAIN-SUFFIX,bnetproduct-a.akamaihd.net
